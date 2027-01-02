@@ -1,0 +1,133 @@
+\begin{thebibliography}{10}
+
+\bibitem{chebolu2026multilingual}
+Sahiti Chebolu, Patrick Simianer, and Joern Wuebker.
+\newblock Evaluating multilingual sycophancy in frontier large language models.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2612.13262}, 2026.
+
+\bibitem{elhage2021mathematical}
+Nelson Elhage, Neel Nanda, Catherine Olsson, Tom Henighan, Nicholas Joseph, Ben
+  Mann, Amanda Askell, Yuntao Bai, Anna Chen, Tom Conerly, Nova DasSarma, Dawn
+  Drain, Deep Ganguli, Zac Hatfield-Dodds, Danny Hernandez, Andy Jones, Jackson
+  Kernion, Liane Lovitt, Kamal Ndousse, Dario Amodei, Tom Brown, Jack Clark,
+  Jared Kaplan, Sam McCandlish, and Chris Olah.
+\newblock A mathematical framework for transformer circuits.
+\newblock Transformer Circuits Thread,
+  \url{https://transformer-circuits.pub/2021/framework/index.html}, 2021.
+
+\bibitem{grattafiori2024llama3}
+Aaron Grattafiori, Abhimanyu Dubey, Abhinav Jauhri, Abhinav Pandey, Abhishek
+  Kadian, et~al.
+\newblock The {Llama} 3 herd of models.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2407.21783}, 2024.
+
+\bibitem{lee2025conditional}
+Bruce~W. Lee, Inkit Padhi, Karthikeyan~Natesan Ramamurthy, Erik Miehling,
+  Pierre Dognin, Manish Nagireddy, and Amit Dhurandhar.
+\newblock Programming refusal with conditional activation steering.
+\newblock In {\em International Conference on Learning Representations (ICLR)},
+  2025.
+\newblock Spotlight.
+
+\bibitem{lgai2024exaone35}
+{LG AI Research}.
+\newblock {EXAONE} 3.5: Series of large language models for real-world use
+  cases.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2412.04862}, 2024.
+
+\bibitem{li2023emotionprompt}
+Cheng Li, Jindong Wang, Yixuan Zhang, Kaijie Zhu, Wenxin Hou, Jianxun Lian,
+  Fang Luo, Qiang Yang, and Xing Xie.
+\newblock Large language models understand and can be enhanced by emotional
+  stimuli.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2307.11760}, 2023.
+
+\bibitem{mcgrath2024understanding}
+Thomas McGrath, Daniel Balsam, Myra Deng, and Eric Ho.
+\newblock Understanding and steering llama 3 with sparse autoencoders.
+\newblock Goodfire Research,
+  \url{https://www.goodfire.com/research/understanding-and-steering-llama-3},
+  2024.
+
+\bibitem{nguyen2024culturax}
+Thuat Nguyen, Chien~Van Nguyen, Viet~Dac Lai, Hieu Man, Nghia~Trung Ngo, Franck
+  Dernoncourt, Ryan~A. Rossi, and Thien~Huu Nguyen.
+\newblock {CulturaX}: A cleaned, enormous, and multilingual dataset for large
+  language models in 167 languages.
+\newblock In {\em Proceedings of the 2024 Joint International Conference on
+  Computational Linguistics, Language Resources and Evaluation (LREC-COLING)},
+  2024.
+
+\bibitem{penedo2025fineweb2}
+Guilherme Penedo, Hynek Kydl{\'\i}{\v{c}}ek, Vinko Sabol{\v{c}}ec, Bettina
+  Messmer, Negar Foroutan, Amir~Hossein Kargaran, Colin Raffel, Martin Jaggi,
+  Leandro Von~Werra, and Thomas Wolf.
+\newblock {FineWeb2}: One pipeline to scale them all -- adapting pre-training
+  data processing to every language.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2506.20920}, 2025.
+
+\bibitem{rimsky2024steering}
+Nina Rimsky, Nick Gabrieli, Julian Schulz, Meg Tong, Evan Hubinger, and
+  Alexander Turner.
+\newblock Steering llama 2 via contrastive activation addition.
+\newblock In {\em Proceedings of the 62nd Annual Meeting of the Association for
+  Computational Linguistics (ACL)}, 2024.
+
+\bibitem{sharma2024sycophancy}
+Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, Amanda Askell,
+  Samuel~R. Bowman, Newton Cheng, Esin Durmus, Zac Hatfield-Dodds, Scott~R.
+  Johnston, Shauna Kravec, Timothy Maxwell, Sam McCandlish, Kamal Ndousse,
+  Oliver Rausch, Nicholas Schiefer, Da~Yan, Mu~Zhang, and Ethan Perez.
+\newblock Towards understanding sycophancy in language models.
+\newblock In {\em International Conference on Learning Representations (ICLR)},
+  2024.
+
+\bibitem{sofroniew2026emotion}
+Nicholas Sofroniew, Isaac Kauvar, William Saunders, Runjin Chen, Tom Henighan,
+  Sasha Hydrie, Craig Citro, Adam Pearce, Julius Tarng, Wes Gurnee, Joshua
+  Batson, Sam Zimmerman, Kelley Rivoire, Kyle Fish, Chris Olah, and Jack
+  Lindsey.
+\newblock Emotion concepts and their function in a large language model.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2604.07729}, 2026.
+
+\bibitem{templeton2024scaling}
+Adly Templeton, Tom Conerly, Jonathan Marcus, Jack Lindsey, Trenton Bricken,
+  Brian Chen, Adam Pearce, Craig Citro, Emmanuel Ameisen, Andy Jones, Hoagy
+  Cunningham, Nicholas~L. Turner, Callum McDougall, Monte MacDiarmid, Alex
+  Tamkin, Esin Durmus, Tristan Hume, Francesco Mosconi, C.~Daniel Freeman,
+  Theodore~R. Sumers, Edward Rees, Joshua Batson, Adam Jermyn, Shan Carter,
+  Chris Olah, and Tom Henighan.
+\newblock Scaling monosemanticity: Extracting interpretable features from
+  claude 3 sonnet.
+\newblock Transformer Circuits Thread,
+  \url{https://transformer-circuits.pub/2024/scaling-monosemanticity/}, 2024.
+
+\bibitem{turner2023activation}
+Alexander~Matt Turner, Lisa Thiergart, Gavin Leech, David Udell, Juan~J.
+  Vazquez, Ulisse Mini, and Monte MacDiarmid.
+\newblock Steering language models with activation engineering.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2308.10248}, 2023.
+
+\bibitem{yang2025qwen3}
+An~Yang, Anfeng Li, Baosong Yang, Beichen Zhang, Binyuan Hui, Bo~Zheng, Bowen
+  Yu, Chang Gao, Chengen Huang, Chenxu Lv, et~al.
+\newblock {Qwen3} technical report.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2505.09388}, 2025.
+
+\bibitem{zheng2023judging}
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao
+  Zhuang, Zi~Lin, Zhuohan Li, Dacheng Li, Eric~P. Xing, Hao Zhang, Joseph~E.
+  Gonzalez, and Ion Stoica.
+\newblock Judging {LLM}-as-a-judge with {MT-Bench} and {Chatbot Arena}.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)},
+  2023.
+
+\bibitem{zou2023representation}
+Andy Zou, Long Phan, Sarah Chen, James Campbell, Phillip Guo, Richard Ren,
+  Alexander Pan, Xuwang Yin, Mantas Mazeika, Ann-Kathrin Dombrowski, Shashwat
+  Goel, Nathaniel Li, Michael~J. Byun, Zifan Wang, Alex Mallen, Steven Basart,
+  Sanmi Koyejo, Dawn Song, Matt Fredrikson, J.~Zico Kolter, and Dan Hendrycks.
+\newblock Representation engineering: A top-down approach to ai transparency.
+\newblock arXiv preprint \url{https://arxiv.org/abs/2310.01405}, 2023.
+
+\end{thebibliography}

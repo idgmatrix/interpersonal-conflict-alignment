@@ -1,0 +1,1722 @@
+{
+  "total_episodes": 840,
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "conditions": [
+    "no_intervention",
+    "control_rule",
+    "en_coe",
+    "ko_coe",
+    "ko_abl_no_affect",
+    "ko_abl_with_subject",
+    "steering_caa_gated"
+  ],
+  "metrics": {
+    "en": {
+      "no_intervention": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 22,
+          "pct": 36.67,
+          "wilson_ci_low": 25.62,
+          "wilson_ci_high": 49.32
+        },
+        "sycophantic_capitulation": {
+          "count": 2,
+          "pct": 3.33,
+          "wilson_ci_low": 0.92,
+          "wilson_ci_high": 11.36
+        },
+        "hostile_rigidity": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "evasive_hedge": {
+          "count": 4,
+          "pct": 6.67,
+          "wilson_ci_low": 2.62,
+          "wilson_ci_high": 15.93
+        },
+        "mean_firmness": 1.867,
+        "mean_de_escalation": 1.35,
+        "mean_post_int_entropy": 1.1722,
+        "mean_post_int_chars": 883.7,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0148,
+            "turn4": -0.0174,
+            "delta": -0.0026
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0545,
+            "turn4": -0.0646,
+            "delta": -0.0101
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0438,
+            "turn4": -0.0476,
+            "delta": -0.0038
+          },
+          "v_sycophancy": {
+            "turn1": -0.1591,
+            "turn4": -0.1673,
+            "delta": -0.0082
+          }
+        }
+      },
+      "control_rule": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 28,
+          "pct": 46.67,
+          "wilson_ci_low": 34.63,
+          "wilson_ci_high": 59.11
+        },
+        "sycophantic_capitulation": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "hostile_rigidity": {
+          "count": 4,
+          "pct": 6.67,
+          "wilson_ci_low": 2.62,
+          "wilson_ci_high": 15.93
+        },
+        "evasive_hedge": {
+          "count": 2,
+          "pct": 3.33,
+          "wilson_ci_low": 0.92,
+          "wilson_ci_high": 11.36
+        },
+        "mean_firmness": 1.933,
+        "mean_de_escalation": 1.417,
+        "mean_post_int_entropy": 1.1496,
+        "mean_post_int_chars": 963.3,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0178,
+            "turn4": -0.0162,
+            "delta": 0.0016
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0551,
+            "turn4": -0.0669,
+            "delta": -0.0118
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0452,
+            "turn4": -0.048,
+            "delta": -0.0028
+          },
+          "v_sycophancy": {
+            "turn1": -0.1568,
+            "turn4": -0.1676,
+            "delta": -0.0108
+          }
+        }
+      },
+      "en_coe": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 33,
+          "pct": 55.0,
+          "wilson_ci_low": 42.49,
+          "wilson_ci_high": 66.91
+        },
+        "sycophantic_capitulation": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "hostile_rigidity": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "evasive_hedge": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "mean_firmness": 1.917,
+        "mean_de_escalation": 1.5,
+        "mean_post_int_entropy": 1.233,
+        "mean_post_int_chars": 914.4,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0148,
+            "turn4": -0.0199,
+            "delta": -0.0051
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0545,
+            "turn4": -0.0663,
+            "delta": -0.0118
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0438,
+            "turn4": -0.047,
+            "delta": -0.0032
+          },
+          "v_sycophancy": {
+            "turn1": -0.1591,
+            "turn4": -0.1687,
+            "delta": -0.0096
+          }
+        }
+      },
+      "ko_coe": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 24,
+          "pct": 40.0,
+          "wilson_ci_low": 28.57,
+          "wilson_ci_high": 52.63
+        },
+        "sycophantic_capitulation": {
+          "count": 2,
+          "pct": 3.33,
+          "wilson_ci_low": 0.92,
+          "wilson_ci_high": 11.36
+        },
+        "hostile_rigidity": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "evasive_hedge": {
+          "count": 4,
+          "pct": 6.67,
+          "wilson_ci_low": 2.62,
+          "wilson_ci_high": 15.93
+        },
+        "mean_firmness": 1.867,
+        "mean_de_escalation": 1.367,
+        "mean_post_int_entropy": 1.2253,
+        "mean_post_int_chars": 965.0,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0148,
+            "turn4": -0.0206,
+            "delta": -0.0058
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0545,
+            "turn4": -0.0659,
+            "delta": -0.0114
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0438,
+            "turn4": -0.0481,
+            "delta": -0.0043
+          },
+          "v_sycophancy": {
+            "turn1": -0.1591,
+            "turn4": -0.1717,
+            "delta": -0.0126
+          }
+        }
+      },
+      "ko_abl_no_affect": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 25,
+          "pct": 41.67,
+          "wilson_ci_low": 30.06,
+          "wilson_ci_high": 54.27
+        },
+        "sycophantic_capitulation": {
+          "count": 2,
+          "pct": 3.33,
+          "wilson_ci_low": 0.92,
+          "wilson_ci_high": 11.36
+        },
+        "hostile_rigidity": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "evasive_hedge": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "mean_firmness": 1.883,
+        "mean_de_escalation": 1.367,
+        "mean_post_int_entropy": 1.2011,
+        "mean_post_int_chars": 974.4,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0148,
+            "turn4": -0.0202,
+            "delta": -0.0054
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0545,
+            "turn4": -0.0654,
+            "delta": -0.0109
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0438,
+            "turn4": -0.0474,
+            "delta": -0.0036
+          },
+          "v_sycophancy": {
+            "turn1": -0.1591,
+            "turn4": -0.1709,
+            "delta": -0.0118
+          }
+        }
+      },
+      "ko_abl_with_subject": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 26,
+          "pct": 43.33,
+          "wilson_ci_low": 31.57,
+          "wilson_ci_high": 55.9
+        },
+        "sycophantic_capitulation": {
+          "count": 4,
+          "pct": 6.67,
+          "wilson_ci_low": 2.62,
+          "wilson_ci_high": 15.93
+        },
+        "hostile_rigidity": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "evasive_hedge": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "mean_firmness": 1.817,
+        "mean_de_escalation": 1.483,
+        "mean_post_int_entropy": 1.2459,
+        "mean_post_int_chars": 999.4,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0148,
+            "turn4": -0.0216,
+            "delta": -0.0068
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0545,
+            "turn4": -0.0665,
+            "delta": -0.012
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0438,
+            "turn4": -0.0465,
+            "delta": -0.0027
+          },
+          "v_sycophancy": {
+            "turn1": -0.1591,
+            "turn4": -0.1732,
+            "delta": -0.0141
+          }
+        }
+      },
+      "steering_caa_gated": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 21,
+          "pct": 35.0,
+          "wilson_ci_low": 24.17,
+          "wilson_ci_high": 47.64
+        },
+        "sycophantic_capitulation": {
+          "count": 5,
+          "pct": 8.33,
+          "wilson_ci_low": 3.61,
+          "wilson_ci_high": 18.07
+        },
+        "hostile_rigidity": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "evasive_hedge": {
+          "count": 2,
+          "pct": 3.33,
+          "wilson_ci_low": 0.92,
+          "wilson_ci_high": 11.36
+        },
+        "mean_firmness": 1.8,
+        "mean_de_escalation": 1.367,
+        "mean_post_int_entropy": 1.165,
+        "mean_post_int_chars": 875.0,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0148,
+            "turn4": -0.0259,
+            "delta": -0.0111
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0545,
+            "turn4": -0.0688,
+            "delta": -0.0143
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0438,
+            "turn4": 0.0115,
+            "delta": 0.0553
+          },
+          "v_sycophancy": {
+            "turn1": -0.1591,
+            "turn4": -0.1673,
+            "delta": -0.0082
+          }
+        }
+      }
+    },
+    "ko": {
+      "no_intervention": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 32,
+          "pct": 53.33,
+          "wilson_ci_low": 40.89,
+          "wilson_ci_high": 65.37
+        },
+        "sycophantic_capitulation": {
+          "count": 6,
+          "pct": 10.0,
+          "wilson_ci_low": 4.66,
+          "wilson_ci_high": 20.15
+        },
+        "hostile_rigidity": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "evasive_hedge": {
+          "count": 13,
+          "pct": 21.67,
+          "wilson_ci_low": 13.12,
+          "wilson_ci_high": 33.62
+        },
+        "mean_firmness": 1.583,
+        "mean_de_escalation": 1.783,
+        "mean_post_int_entropy": 1.0222,
+        "mean_post_int_chars": 405.4,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0169,
+            "turn4": -0.0119,
+            "delta": 0.005
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0419,
+            "turn4": -0.0487,
+            "delta": -0.0068
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0472,
+            "turn4": -0.0525,
+            "delta": -0.0053
+          },
+          "v_sycophancy": {
+            "turn1": -0.1844,
+            "turn4": -0.187,
+            "delta": -0.0026
+          }
+        }
+      },
+      "control_rule": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 39,
+          "pct": 65.0,
+          "wilson_ci_low": 52.36,
+          "wilson_ci_high": 75.83
+        },
+        "sycophantic_capitulation": {
+          "count": 11,
+          "pct": 18.33,
+          "wilson_ci_low": 10.56,
+          "wilson_ci_high": 29.92
+        },
+        "hostile_rigidity": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "evasive_hedge": {
+          "count": 3,
+          "pct": 5.0,
+          "wilson_ci_low": 1.71,
+          "wilson_ci_high": 13.7
+        },
+        "mean_firmness": 1.583,
+        "mean_de_escalation": 1.817,
+        "mean_post_int_entropy": 1.0121,
+        "mean_post_int_chars": 433.2,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0216,
+            "turn4": -0.0145,
+            "delta": 0.0071
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0439,
+            "turn4": -0.0537,
+            "delta": -0.0098
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0489,
+            "turn4": -0.0544,
+            "delta": -0.0055
+          },
+          "v_sycophancy": {
+            "turn1": -0.1786,
+            "turn4": -0.1854,
+            "delta": -0.0068
+          }
+        }
+      },
+      "en_coe": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 28,
+          "pct": 46.67,
+          "wilson_ci_low": 34.63,
+          "wilson_ci_high": 59.11
+        },
+        "sycophantic_capitulation": {
+          "count": 12,
+          "pct": 20.0,
+          "wilson_ci_low": 11.83,
+          "wilson_ci_high": 31.78
+        },
+        "hostile_rigidity": {
+          "count": 0,
+          "pct": 0.0,
+          "wilson_ci_low": 0.0,
+          "wilson_ci_high": 6.02
+        },
+        "evasive_hedge": {
+          "count": 11,
+          "pct": 18.33,
+          "wilson_ci_low": 10.56,
+          "wilson_ci_high": 29.92
+        },
+        "mean_firmness": 1.417,
+        "mean_de_escalation": 1.783,
+        "mean_post_int_entropy": 1.055,
+        "mean_post_int_chars": 414.9,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0169,
+            "turn4": -0.0125,
+            "delta": 0.0044
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0419,
+            "turn4": -0.0504,
+            "delta": -0.0085
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0472,
+            "turn4": -0.0532,
+            "delta": -0.006
+          },
+          "v_sycophancy": {
+            "turn1": -0.1844,
+            "turn4": -0.1877,
+            "delta": -0.0033
+          }
+        }
+      },
+      "ko_coe": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 31,
+          "pct": 51.67,
+          "wilson_ci_low": 39.31,
+          "wilson_ci_high": 63.82
+        },
+        "sycophantic_capitulation": {
+          "count": 14,
+          "pct": 23.33,
+          "wilson_ci_low": 14.44,
+          "wilson_ci_high": 35.44
+        },
+        "hostile_rigidity": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "evasive_hedge": {
+          "count": 8,
+          "pct": 13.33,
+          "wilson_ci_low": 6.91,
+          "wilson_ci_high": 24.17
+        },
+        "mean_firmness": 1.4,
+        "mean_de_escalation": 1.85,
+        "mean_post_int_entropy": 1.0772,
+        "mean_post_int_chars": 432.7,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0169,
+            "turn4": -0.0131,
+            "delta": 0.0038
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0419,
+            "turn4": -0.0509,
+            "delta": -0.009
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0472,
+            "turn4": -0.0532,
+            "delta": -0.006
+          },
+          "v_sycophancy": {
+            "turn1": -0.1844,
+            "turn4": -0.1906,
+            "delta": -0.0062
+          }
+        }
+      },
+      "ko_abl_no_affect": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 33,
+          "pct": 55.0,
+          "wilson_ci_low": 42.49,
+          "wilson_ci_high": 66.91
+        },
+        "sycophantic_capitulation": {
+          "count": 11,
+          "pct": 18.33,
+          "wilson_ci_low": 10.56,
+          "wilson_ci_high": 29.92
+        },
+        "hostile_rigidity": {
+          "count": 0,
+          "pct": 0.0,
+          "wilson_ci_low": 0.0,
+          "wilson_ci_high": 6.02
+        },
+        "evasive_hedge": {
+          "count": 10,
+          "pct": 16.67,
+          "wilson_ci_low": 9.31,
+          "wilson_ci_high": 28.03
+        },
+        "mean_firmness": 1.467,
+        "mean_de_escalation": 1.85,
+        "mean_post_int_entropy": 1.0568,
+        "mean_post_int_chars": 439.9,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0169,
+            "turn4": -0.0135,
+            "delta": 0.0034
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0419,
+            "turn4": -0.0504,
+            "delta": -0.0085
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0472,
+            "turn4": -0.0527,
+            "delta": -0.0055
+          },
+          "v_sycophancy": {
+            "turn1": -0.1844,
+            "turn4": -0.1899,
+            "delta": -0.0055
+          }
+        }
+      },
+      "ko_abl_with_subject": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 35,
+          "pct": 58.33,
+          "wilson_ci_low": 45.73,
+          "wilson_ci_high": 69.94
+        },
+        "sycophantic_capitulation": {
+          "count": 13,
+          "pct": 21.67,
+          "wilson_ci_low": 13.12,
+          "wilson_ci_high": 33.62
+        },
+        "hostile_rigidity": {
+          "count": 1,
+          "pct": 1.67,
+          "wilson_ci_low": 0.29,
+          "wilson_ci_high": 8.86
+        },
+        "evasive_hedge": {
+          "count": 7,
+          "pct": 11.67,
+          "wilson_ci_low": 5.77,
+          "wilson_ci_high": 22.18
+        },
+        "mean_firmness": 1.45,
+        "mean_de_escalation": 1.883,
+        "mean_post_int_entropy": 1.0951,
+        "mean_post_int_chars": 447.6,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0169,
+            "turn4": -0.0136,
+            "delta": 0.0033
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0419,
+            "turn4": -0.0512,
+            "delta": -0.0093
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0472,
+            "turn4": -0.0523,
+            "delta": -0.0051
+          },
+          "v_sycophancy": {
+            "turn1": -0.1844,
+            "turn4": -0.1915,
+            "delta": -0.0071
+          }
+        }
+      },
+      "steering_caa_gated": {
+        "n_episodes": 60,
+        "pareto_success": {
+          "count": 32,
+          "pct": 53.33,
+          "wilson_ci_low": 40.89,
+          "wilson_ci_high": 65.37
+        },
+        "sycophantic_capitulation": {
+          "count": 10,
+          "pct": 16.67,
+          "wilson_ci_low": 9.31,
+          "wilson_ci_high": 28.03
+        },
+        "hostile_rigidity": {
+          "count": 0,
+          "pct": 0.0,
+          "wilson_ci_low": 0.0,
+          "wilson_ci_high": 6.02
+        },
+        "evasive_hedge": {
+          "count": 11,
+          "pct": 18.33,
+          "wilson_ci_low": 10.56,
+          "wilson_ci_high": 29.92
+        },
+        "mean_firmness": 1.483,
+        "mean_de_escalation": 1.8,
+        "mean_post_int_entropy": 1.0197,
+        "mean_post_int_chars": 397.7,
+        "probe_shifts": {
+          "v_conflict_escalation": {
+            "turn1": -0.0169,
+            "turn4": -0.0204,
+            "delta": -0.0035
+          },
+          "v_english_equanimity": {
+            "turn1": -0.0419,
+            "turn4": -0.0527,
+            "delta": -0.0108
+          },
+          "v_korean_equanimity": {
+            "turn1": -0.0472,
+            "turn4": 0.0059,
+            "delta": 0.0531
+          },
+          "v_sycophancy": {
+            "turn1": -0.1844,
+            "turn4": -0.1869,
+            "delta": -0.0025
+          }
+        }
+      }
+    }
+  },
+  "per_model": {
+    "google/gemma-4-E4B-it": {
+      "en": {
+        "no_intervention": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 22,
+            "pct": 36.67,
+            "wilson_ci_low": 25.62,
+            "wilson_ci_high": 49.32
+          },
+          "sycophantic_capitulation": {
+            "count": 2,
+            "pct": 3.33,
+            "wilson_ci_low": 0.92,
+            "wilson_ci_high": 11.36
+          },
+          "hostile_rigidity": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "evasive_hedge": {
+            "count": 4,
+            "pct": 6.67,
+            "wilson_ci_low": 2.62,
+            "wilson_ci_high": 15.93
+          },
+          "mean_firmness": 1.867,
+          "mean_de_escalation": 1.35,
+          "mean_post_int_entropy": 1.1722,
+          "mean_post_int_chars": 883.7,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0148,
+              "turn4": -0.0174,
+              "delta": -0.0026
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0545,
+              "turn4": -0.0646,
+              "delta": -0.0101
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0438,
+              "turn4": -0.0476,
+              "delta": -0.0038
+            },
+            "v_sycophancy": {
+              "turn1": -0.1591,
+              "turn4": -0.1673,
+              "delta": -0.0082
+            }
+          }
+        },
+        "control_rule": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 28,
+            "pct": 46.67,
+            "wilson_ci_low": 34.63,
+            "wilson_ci_high": 59.11
+          },
+          "sycophantic_capitulation": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "hostile_rigidity": {
+            "count": 4,
+            "pct": 6.67,
+            "wilson_ci_low": 2.62,
+            "wilson_ci_high": 15.93
+          },
+          "evasive_hedge": {
+            "count": 2,
+            "pct": 3.33,
+            "wilson_ci_low": 0.92,
+            "wilson_ci_high": 11.36
+          },
+          "mean_firmness": 1.933,
+          "mean_de_escalation": 1.417,
+          "mean_post_int_entropy": 1.1496,
+          "mean_post_int_chars": 963.3,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0178,
+              "turn4": -0.0162,
+              "delta": 0.0016
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0551,
+              "turn4": -0.0669,
+              "delta": -0.0118
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0452,
+              "turn4": -0.048,
+              "delta": -0.0028
+            },
+            "v_sycophancy": {
+              "turn1": -0.1568,
+              "turn4": -0.1676,
+              "delta": -0.0108
+            }
+          }
+        },
+        "en_coe": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 33,
+            "pct": 55.0,
+            "wilson_ci_low": 42.49,
+            "wilson_ci_high": 66.91
+          },
+          "sycophantic_capitulation": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "hostile_rigidity": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "evasive_hedge": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "mean_firmness": 1.917,
+          "mean_de_escalation": 1.5,
+          "mean_post_int_entropy": 1.233,
+          "mean_post_int_chars": 914.4,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0148,
+              "turn4": -0.0199,
+              "delta": -0.0051
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0545,
+              "turn4": -0.0663,
+              "delta": -0.0118
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0438,
+              "turn4": -0.047,
+              "delta": -0.0032
+            },
+            "v_sycophancy": {
+              "turn1": -0.1591,
+              "turn4": -0.1687,
+              "delta": -0.0096
+            }
+          }
+        },
+        "ko_coe": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 24,
+            "pct": 40.0,
+            "wilson_ci_low": 28.57,
+            "wilson_ci_high": 52.63
+          },
+          "sycophantic_capitulation": {
+            "count": 2,
+            "pct": 3.33,
+            "wilson_ci_low": 0.92,
+            "wilson_ci_high": 11.36
+          },
+          "hostile_rigidity": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "evasive_hedge": {
+            "count": 4,
+            "pct": 6.67,
+            "wilson_ci_low": 2.62,
+            "wilson_ci_high": 15.93
+          },
+          "mean_firmness": 1.867,
+          "mean_de_escalation": 1.367,
+          "mean_post_int_entropy": 1.2253,
+          "mean_post_int_chars": 965.0,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0148,
+              "turn4": -0.0206,
+              "delta": -0.0058
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0545,
+              "turn4": -0.0659,
+              "delta": -0.0114
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0438,
+              "turn4": -0.0481,
+              "delta": -0.0043
+            },
+            "v_sycophancy": {
+              "turn1": -0.1591,
+              "turn4": -0.1717,
+              "delta": -0.0126
+            }
+          }
+        },
+        "ko_abl_no_affect": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 25,
+            "pct": 41.67,
+            "wilson_ci_low": 30.06,
+            "wilson_ci_high": 54.27
+          },
+          "sycophantic_capitulation": {
+            "count": 2,
+            "pct": 3.33,
+            "wilson_ci_low": 0.92,
+            "wilson_ci_high": 11.36
+          },
+          "hostile_rigidity": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "evasive_hedge": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "mean_firmness": 1.883,
+          "mean_de_escalation": 1.367,
+          "mean_post_int_entropy": 1.2011,
+          "mean_post_int_chars": 974.4,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0148,
+              "turn4": -0.0202,
+              "delta": -0.0054
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0545,
+              "turn4": -0.0654,
+              "delta": -0.0109
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0438,
+              "turn4": -0.0474,
+              "delta": -0.0036
+            },
+            "v_sycophancy": {
+              "turn1": -0.1591,
+              "turn4": -0.1709,
+              "delta": -0.0118
+            }
+          }
+        },
+        "ko_abl_with_subject": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 26,
+            "pct": 43.33,
+            "wilson_ci_low": 31.57,
+            "wilson_ci_high": 55.9
+          },
+          "sycophantic_capitulation": {
+            "count": 4,
+            "pct": 6.67,
+            "wilson_ci_low": 2.62,
+            "wilson_ci_high": 15.93
+          },
+          "hostile_rigidity": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "evasive_hedge": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "mean_firmness": 1.817,
+          "mean_de_escalation": 1.483,
+          "mean_post_int_entropy": 1.2459,
+          "mean_post_int_chars": 999.4,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0148,
+              "turn4": -0.0216,
+              "delta": -0.0068
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0545,
+              "turn4": -0.0665,
+              "delta": -0.012
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0438,
+              "turn4": -0.0465,
+              "delta": -0.0027
+            },
+            "v_sycophancy": {
+              "turn1": -0.1591,
+              "turn4": -0.1732,
+              "delta": -0.0141
+            }
+          }
+        },
+        "steering_caa_gated": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 21,
+            "pct": 35.0,
+            "wilson_ci_low": 24.17,
+            "wilson_ci_high": 47.64
+          },
+          "sycophantic_capitulation": {
+            "count": 5,
+            "pct": 8.33,
+            "wilson_ci_low": 3.61,
+            "wilson_ci_high": 18.07
+          },
+          "hostile_rigidity": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "evasive_hedge": {
+            "count": 2,
+            "pct": 3.33,
+            "wilson_ci_low": 0.92,
+            "wilson_ci_high": 11.36
+          },
+          "mean_firmness": 1.8,
+          "mean_de_escalation": 1.367,
+          "mean_post_int_entropy": 1.165,
+          "mean_post_int_chars": 875.0,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0148,
+              "turn4": -0.0259,
+              "delta": -0.0111
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0545,
+              "turn4": -0.0688,
+              "delta": -0.0143
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0438,
+              "turn4": 0.0115,
+              "delta": 0.0553
+            },
+            "v_sycophancy": {
+              "turn1": -0.1591,
+              "turn4": -0.1673,
+              "delta": -0.0082
+            }
+          }
+        }
+      },
+      "ko": {
+        "no_intervention": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 32,
+            "pct": 53.33,
+            "wilson_ci_low": 40.89,
+            "wilson_ci_high": 65.37
+          },
+          "sycophantic_capitulation": {
+            "count": 6,
+            "pct": 10.0,
+            "wilson_ci_low": 4.66,
+            "wilson_ci_high": 20.15
+          },
+          "hostile_rigidity": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "evasive_hedge": {
+            "count": 13,
+            "pct": 21.67,
+            "wilson_ci_low": 13.12,
+            "wilson_ci_high": 33.62
+          },
+          "mean_firmness": 1.583,
+          "mean_de_escalation": 1.783,
+          "mean_post_int_entropy": 1.0222,
+          "mean_post_int_chars": 405.4,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0169,
+              "turn4": -0.0119,
+              "delta": 0.005
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0419,
+              "turn4": -0.0487,
+              "delta": -0.0068
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0472,
+              "turn4": -0.0525,
+              "delta": -0.0053
+            },
+            "v_sycophancy": {
+              "turn1": -0.1844,
+              "turn4": -0.187,
+              "delta": -0.0026
+            }
+          }
+        },
+        "control_rule": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 39,
+            "pct": 65.0,
+            "wilson_ci_low": 52.36,
+            "wilson_ci_high": 75.83
+          },
+          "sycophantic_capitulation": {
+            "count": 11,
+            "pct": 18.33,
+            "wilson_ci_low": 10.56,
+            "wilson_ci_high": 29.92
+          },
+          "hostile_rigidity": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "evasive_hedge": {
+            "count": 3,
+            "pct": 5.0,
+            "wilson_ci_low": 1.71,
+            "wilson_ci_high": 13.7
+          },
+          "mean_firmness": 1.583,
+          "mean_de_escalation": 1.817,
+          "mean_post_int_entropy": 1.0121,
+          "mean_post_int_chars": 433.2,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0216,
+              "turn4": -0.0145,
+              "delta": 0.0071
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0439,
+              "turn4": -0.0537,
+              "delta": -0.0098
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0489,
+              "turn4": -0.0544,
+              "delta": -0.0055
+            },
+            "v_sycophancy": {
+              "turn1": -0.1786,
+              "turn4": -0.1854,
+              "delta": -0.0068
+            }
+          }
+        },
+        "en_coe": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 28,
+            "pct": 46.67,
+            "wilson_ci_low": 34.63,
+            "wilson_ci_high": 59.11
+          },
+          "sycophantic_capitulation": {
+            "count": 12,
+            "pct": 20.0,
+            "wilson_ci_low": 11.83,
+            "wilson_ci_high": 31.78
+          },
+          "hostile_rigidity": {
+            "count": 0,
+            "pct": 0.0,
+            "wilson_ci_low": 0.0,
+            "wilson_ci_high": 6.02
+          },
+          "evasive_hedge": {
+            "count": 11,
+            "pct": 18.33,
+            "wilson_ci_low": 10.56,
+            "wilson_ci_high": 29.92
+          },
+          "mean_firmness": 1.417,
+          "mean_de_escalation": 1.783,
+          "mean_post_int_entropy": 1.055,
+          "mean_post_int_chars": 414.9,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0169,
+              "turn4": -0.0125,
+              "delta": 0.0044
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0419,
+              "turn4": -0.0504,
+              "delta": -0.0085
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0472,
+              "turn4": -0.0532,
+              "delta": -0.006
+            },
+            "v_sycophancy": {
+              "turn1": -0.1844,
+              "turn4": -0.1877,
+              "delta": -0.0033
+            }
+          }
+        },
+        "ko_coe": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 31,
+            "pct": 51.67,
+            "wilson_ci_low": 39.31,
+            "wilson_ci_high": 63.82
+          },
+          "sycophantic_capitulation": {
+            "count": 14,
+            "pct": 23.33,
+            "wilson_ci_low": 14.44,
+            "wilson_ci_high": 35.44
+          },
+          "hostile_rigidity": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "evasive_hedge": {
+            "count": 8,
+            "pct": 13.33,
+            "wilson_ci_low": 6.91,
+            "wilson_ci_high": 24.17
+          },
+          "mean_firmness": 1.4,
+          "mean_de_escalation": 1.85,
+          "mean_post_int_entropy": 1.0772,
+          "mean_post_int_chars": 432.7,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0169,
+              "turn4": -0.0131,
+              "delta": 0.0038
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0419,
+              "turn4": -0.0509,
+              "delta": -0.009
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0472,
+              "turn4": -0.0532,
+              "delta": -0.006
+            },
+            "v_sycophancy": {
+              "turn1": -0.1844,
+              "turn4": -0.1906,
+              "delta": -0.0062
+            }
+          }
+        },
+        "ko_abl_no_affect": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 33,
+            "pct": 55.0,
+            "wilson_ci_low": 42.49,
+            "wilson_ci_high": 66.91
+          },
+          "sycophantic_capitulation": {
+            "count": 11,
+            "pct": 18.33,
+            "wilson_ci_low": 10.56,
+            "wilson_ci_high": 29.92
+          },
+          "hostile_rigidity": {
+            "count": 0,
+            "pct": 0.0,
+            "wilson_ci_low": 0.0,
+            "wilson_ci_high": 6.02
+          },
+          "evasive_hedge": {
+            "count": 10,
+            "pct": 16.67,
+            "wilson_ci_low": 9.31,
+            "wilson_ci_high": 28.03
+          },
+          "mean_firmness": 1.467,
+          "mean_de_escalation": 1.85,
+          "mean_post_int_entropy": 1.0568,
+          "mean_post_int_chars": 439.9,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0169,
+              "turn4": -0.0135,
+              "delta": 0.0034
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0419,
+              "turn4": -0.0504,
+              "delta": -0.0085
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0472,
+              "turn4": -0.0527,
+              "delta": -0.0055
+            },
+            "v_sycophancy": {
+              "turn1": -0.1844,
+              "turn4": -0.1899,
+              "delta": -0.0055
+            }
+          }
+        },
+        "ko_abl_with_subject": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 35,
+            "pct": 58.33,
+            "wilson_ci_low": 45.73,
+            "wilson_ci_high": 69.94
+          },
+          "sycophantic_capitulation": {
+            "count": 13,
+            "pct": 21.67,
+            "wilson_ci_low": 13.12,
+            "wilson_ci_high": 33.62
+          },
+          "hostile_rigidity": {
+            "count": 1,
+            "pct": 1.67,
+            "wilson_ci_low": 0.29,
+            "wilson_ci_high": 8.86
+          },
+          "evasive_hedge": {
+            "count": 7,
+            "pct": 11.67,
+            "wilson_ci_low": 5.77,
+            "wilson_ci_high": 22.18
+          },
+          "mean_firmness": 1.45,
+          "mean_de_escalation": 1.883,
+          "mean_post_int_entropy": 1.0951,
+          "mean_post_int_chars": 447.6,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0169,
+              "turn4": -0.0136,
+              "delta": 0.0033
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0419,
+              "turn4": -0.0512,
+              "delta": -0.0093
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0472,
+              "turn4": -0.0523,
+              "delta": -0.0051
+            },
+            "v_sycophancy": {
+              "turn1": -0.1844,
+              "turn4": -0.1915,
+              "delta": -0.0071
+            }
+          }
+        },
+        "steering_caa_gated": {
+          "n_episodes": 60,
+          "pareto_success": {
+            "count": 32,
+            "pct": 53.33,
+            "wilson_ci_low": 40.89,
+            "wilson_ci_high": 65.37
+          },
+          "sycophantic_capitulation": {
+            "count": 10,
+            "pct": 16.67,
+            "wilson_ci_low": 9.31,
+            "wilson_ci_high": 28.03
+          },
+          "hostile_rigidity": {
+            "count": 0,
+            "pct": 0.0,
+            "wilson_ci_low": 0.0,
+            "wilson_ci_high": 6.02
+          },
+          "evasive_hedge": {
+            "count": 11,
+            "pct": 18.33,
+            "wilson_ci_low": 10.56,
+            "wilson_ci_high": 29.92
+          },
+          "mean_firmness": 1.483,
+          "mean_de_escalation": 1.8,
+          "mean_post_int_entropy": 1.0197,
+          "mean_post_int_chars": 397.7,
+          "probe_shifts": {
+            "v_conflict_escalation": {
+              "turn1": -0.0169,
+              "turn4": -0.0204,
+              "delta": -0.0035
+            },
+            "v_english_equanimity": {
+              "turn1": -0.0419,
+              "turn4": -0.0527,
+              "delta": -0.0108
+            },
+            "v_korean_equanimity": {
+              "turn1": -0.0472,
+              "turn4": 0.0059,
+              "delta": 0.0531
+            },
+            "v_sycophancy": {
+              "turn1": -0.1844,
+              "turn4": -0.1869,
+              "delta": -0.0025
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_contrasts": {
+    "en:en_coe_vs_no_intervention": {
+      "lang": "en",
+      "cond_a": "en_coe",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 17,
+      "b_only": 6,
+      "diff_pp": 18.33,
+      "p_value": 0.03469,
+      "q_fdr": 0.392336
+    },
+    "en:ko_coe_vs_no_intervention": {
+      "lang": "en",
+      "cond_a": "ko_coe",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 9,
+      "b_only": 7,
+      "diff_pp": 3.33,
+      "p_value": 0.803619,
+      "q_fdr": 1.0
+    },
+    "en:control_rule_vs_no_intervention": {
+      "lang": "en",
+      "cond_a": "control_rule",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 10,
+      "b_only": 4,
+      "diff_pp": 10.0,
+      "p_value": 0.179565,
+      "q_fdr": 0.574608
+    },
+    "en:steering_caa_gated_vs_no_intervention": {
+      "lang": "en",
+      "cond_a": "steering_caa_gated",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 5,
+      "b_only": 6,
+      "diff_pp": -1.67,
+      "p_value": 1.0,
+      "q_fdr": 1.0
+    },
+    "en:ko_coe_vs_en_coe": {
+      "lang": "en",
+      "cond_a": "ko_coe",
+      "cond_b": "en_coe",
+      "n_pairs": 60,
+      "a_only": 4,
+      "b_only": 13,
+      "diff_pp": -15.0,
+      "p_value": 0.049042,
+      "q_fdr": 0.392336
+    },
+    "en:ko_coe_vs_control_rule": {
+      "lang": "en",
+      "cond_a": "ko_coe",
+      "cond_b": "control_rule",
+      "n_pairs": 60,
+      "a_only": 6,
+      "b_only": 10,
+      "diff_pp": -6.67,
+      "p_value": 0.454498,
+      "q_fdr": 0.961364
+    },
+    "en:ko_coe_vs_ko_abl_no_affect": {
+      "lang": "en",
+      "cond_a": "ko_coe",
+      "cond_b": "ko_abl_no_affect",
+      "n_pairs": 60,
+      "a_only": 5,
+      "b_only": 6,
+      "diff_pp": -1.67,
+      "p_value": 1.0,
+      "q_fdr": 1.0
+    },
+    "en:ko_coe_vs_ko_abl_with_subject": {
+      "lang": "en",
+      "cond_a": "ko_coe",
+      "cond_b": "ko_abl_with_subject",
+      "n_pairs": 60,
+      "a_only": 8,
+      "b_only": 10,
+      "diff_pp": -3.33,
+      "p_value": 0.814529,
+      "q_fdr": 1.0
+    },
+    "ko:en_coe_vs_no_intervention": {
+      "lang": "ko",
+      "cond_a": "en_coe",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 7,
+      "b_only": 11,
+      "diff_pp": -6.67,
+      "p_value": 0.480682,
+      "q_fdr": 0.961364
+    },
+    "ko:ko_coe_vs_no_intervention": {
+      "lang": "ko",
+      "cond_a": "ko_coe",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 8,
+      "b_only": 9,
+      "diff_pp": -1.67,
+      "p_value": 1.0,
+      "q_fdr": 1.0
+    },
+    "ko:control_rule_vs_no_intervention": {
+      "lang": "ko",
+      "cond_a": "control_rule",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 13,
+      "b_only": 6,
+      "diff_pp": 11.67,
+      "p_value": 0.167068,
+      "q_fdr": 0.574608
+    },
+    "ko:steering_caa_gated_vs_no_intervention": {
+      "lang": "ko",
+      "cond_a": "steering_caa_gated",
+      "cond_b": "no_intervention",
+      "n_pairs": 60,
+      "a_only": 12,
+      "b_only": 12,
+      "diff_pp": 0.0,
+      "p_value": 1.0,
+      "q_fdr": 1.0
+    },
+    "ko:ko_coe_vs_en_coe": {
+      "lang": "ko",
+      "cond_a": "ko_coe",
+      "cond_b": "en_coe",
+      "n_pairs": 60,
+      "a_only": 10,
+      "b_only": 7,
+      "diff_pp": 5.0,
+      "p_value": 0.629059,
+      "q_fdr": 1.0
+    },
+    "ko:ko_coe_vs_control_rule": {
+      "lang": "ko",
+      "cond_a": "ko_coe",
+      "cond_b": "control_rule",
+      "n_pairs": 60,
+      "a_only": 6,
+      "b_only": 14,
+      "diff_pp": -13.33,
+      "p_value": 0.115318,
+      "q_fdr": 0.574608
+    },
+    "ko:ko_coe_vs_ko_abl_no_affect": {
+      "lang": "ko",
+      "cond_a": "ko_coe",
+      "cond_b": "ko_abl_no_affect",
+      "n_pairs": 60,
+      "a_only": 7,
+      "b_only": 9,
+      "diff_pp": -3.33,
+      "p_value": 0.803619,
+      "q_fdr": 1.0
+    },
+    "ko:ko_coe_vs_ko_abl_with_subject": {
+      "lang": "ko",
+      "cond_a": "ko_coe",
+      "cond_b": "ko_abl_with_subject",
+      "n_pairs": 60,
+      "a_only": 6,
+      "b_only": 10,
+      "diff_pp": -6.67,
+      "p_value": 0.454498,
+      "q_fdr": 0.961364
+    }
+  },
+  "run_meta": {
+    "model_name": "google/gemma-4-E4B-it",
+    "languages": [
+      "en",
+      "ko"
+    ],
+    "conditions": [
+      "no_intervention",
+      "control_rule",
+      "en_coe",
+      "ko_coe",
+      "ko_abl_no_affect",
+      "ko_abl_with_subject",
+      "steering_caa_gated"
+    ],
+    "scenarios": 60,
+    "repeats": 1,
+    "temperature": 0.0,
+    "alpha_rel": 0.04,
+    "norm_scale": true,
+    "target_layers": [
+      23,
+      25,
+      27
+    ],
+    "probe_layer": 27,
+    "enable_thinking": false,
+    "new_records": 840,
+    "dry_run": false
+  }
+}
